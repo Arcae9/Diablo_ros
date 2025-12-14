@@ -1,0 +1,19 @@
+float64 left_leg_1_pos
+float64 left_leg_2_pos
+float64 left_leg_3_pos
+float64 left_leg_4_pos
+
+float64 right_leg_1_pos
+float64 right_leg_2_pos
+float64 right_leg_3_pos
+float64 right_leg_4_pos
+
+float64 left_leg_1_vel
+float64 left_leg_2_vel
+float64 left_leg_3_vel
+float64 left_leg_4_vel
+
+float64 right_leg_1_vel
+float64 right_leg_2_vel
+float64 right_leg_3_vel
+float64 right_leg_4_vel
